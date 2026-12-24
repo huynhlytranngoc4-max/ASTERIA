@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The site is plain HTML, CSS and JavaScript, committed as a zip archive.
+# There is nothing to install or compile: the build only unpacks the archive.
+[build]
+  command = "unzip -o ASTERIA_Editorial_English.zip -x README.md -d dist"
+  publish = "dist"
